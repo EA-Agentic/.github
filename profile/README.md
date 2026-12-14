@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/55b26015a6d327bbb2cfc3410a950a5e39c2b614/docs/plan/ecosystem/readmes/organization/assets/hero.svg" alt="EA Agentic Platform — Open Infrastructure for the Agentic Era" width="100%" />
+<img src="assets/hero.svg" alt="EA Agentic Platform — Open Infrastructure for the Agentic Era" width="100%" />
 
 **Build · Secure · Connect · Remember · Evolve**
 
@@ -22,7 +22,7 @@ AI infrastructure spans agents, security, protocols, context and model operation
 
 ## Architecture
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/55b26015a6d327bbb2cfc3410a950a5e39c2b614/docs/plan/ecosystem/readmes/organization/assets/architecture.svg" alt="Five products with optional integration contracts; target architecture" width="100%" />
+<img src="assets/architecture.svg" alt="Five products with optional integration contracts; target architecture" width="100%" />
 
 Platform coordinates compatibility, docs and optional distribution. It does not duplicate Agent Runtime, identity, policy, memory, gateway or domain capabilities. CloudOps, DataOps, DevOps, SecOps and AgentOps remain Workrooms, modules and integrations.
 
