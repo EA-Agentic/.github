@@ -49,4 +49,4 @@ Try the workshop and tell us where the next step was unclear.
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/organization/README.md)
 
-Canonical documentation source: [f4119af12fe0](https://github.com/EA-Agentic/company/tree/f4119af12fe024ec48886a6790f63cad65635052/docs/plan/ecosystem/readmes/organization).
+Canonical documentation source: [975a5465d1cc](https://github.com/EA-Agentic/company/tree/975a5465d1cc74fdd99eee95b747533a70a1c11a/docs/plan/ecosystem/readmes/organization).
